@@ -5,15 +5,19 @@ Independent developer in China. I build AI agents and the web products around th
 #### What I work on
 
 **GEO: how brands show up in AI answers**
+
 Generative Engine Optimization. I build systems that ask ChatGPT, Claude, Gemini, Perplexity, Grok and the major Chinese AI apps the questions customers ask, record which brands and sources they cite, and turn that into what to publish next. Collection runs on headless browsers and on real Android phones. I also keep reading notes on GEO research papers and an operations playbook.
 
 **AI digital employees**
+
 AI agents that take over the routine work of a GEO and marketing delivery team: content, publishing, monitoring and client reporting. Actions the AI proposes are carried out by code only after a person confirms them. One version for China, one for overseas teams.
 
 **AI front desk for businesses that sell through chat**
+
 Guests, and the AI assistants acting for them, ask prices and hold a booking through A2A and MCP; the owner confirms with one tap and never touches the money. First for tour operators and small hotels.
 
 **Overseas web products, and a platform to launch them**
+
 A pipeline from finding a search demand to a live, paid website: keyword research, building, launch checks, analytics and payments. Sites I run:
 
 | Site | What it does |
@@ -25,6 +29,7 @@ A pipeline from finding a search demand to a live, paid website: keyword researc
 | [Earth Twin](https://world.jiangwenwu.com) | A 3D Earth and solar system driven by real data |
 
 **Working with AI agents every day**
+
 A shared library of agent skills and rules kept in sync across machines and across coding agents, agents that watch team chats and turn requests into shipped changes, and a personal AI assistant that keeps my tasks and context.
 
 #### Tools I use
